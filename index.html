@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ijen Adventure Tour | Reservasi Paket Wisata Kawah Ijen</title>
+  <link rel="preconnect" href="https://upload.wikimedia.org" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#beranda" class="brand">Ijen<span>Adventure</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#paket">Paket</a></li>
+        <li><a href="#pemesanan">Pemesanan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Wisata Alam Banyuwangi</p>
+        <h1>Jelajahi Blue Fire, Sunrise, dan Danau Toska Kawah Ijen</h1>
+        <p class="hero-description">
+          Paket wisata petualangan menuju Kawah Ijen dengan layanan penginapan, transportasi, makanan, dan pemandu lokal.
+        </p>
+        <div class="hero-actions">
+          <a href="#pemesanan" class="btn btn-primary">Pesan Sekarang</a>
+          <a href="#paket" class="btn btn-outline">Lihat Paket</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <strong>3+</strong>
+          <span>Paket wisata</span>
+        </div>
+        <div class="stat-card">
+          <strong>24 Jam</strong>
+          <span>Trip singkat</span>
+        </div>
+        <div class="stat-card">
+          <strong>Blue Fire</strong>
+          <span>Daya tarik utama</span>
+        </div>
+        <div class="stat-card">
+          <strong>Guide</strong>
+          <span>Pemandu lokal</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="section-label">Tentang Kawah Ijen</p>
+          <h2>Destinasi pendakian malam dengan panorama kawah yang ikonik</h2>
+          <p>
+            Kawah Ijen adalah wisata alam di Jawa Timur yang terkenal dengan fenomena blue fire, danau kawah berwarna hijau toska, sunrise, serta aktivitas penambang belerang tradisional.
+          </p>
+          <p>
+            Website ini dibuat sebagai simulasi sistem reservasi paket wisata untuk UMKM pariwisata. Pengunjung dapat melihat paket, memilih layanan, menghitung biaya, dan melihat resume pemesanan.
+          </p>
+          <div class="feature-list">
+            <div>✓ Foto asli Kawah Ijen</div>
+            <div>✓ Video promosi wisata</div>
+            <div>✓ Kalkulasi harga otomatis</div>
+            <div>✓ Validasi form dengan JavaScript</div>
+          </div>
+        </div>
+        <div class="about-gallery">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Kawah_Ijen_crater_lake.jpg/960px-Kawah_Ijen_crater_lake.jpg" alt="Danau Kawah Ijen berwarna hijau toska" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Blue_fire_of_Ijen%2C_Kawah_Ijen%2C_Java%2C_Indonesia%2C_20220821_0432_9581.jpg/1280px-Blue_fire_of_Ijen%2C_Kawah_Ijen%2C_Java%2C_Indonesia%2C_20220821_0432_9581.jpg" alt="Blue fire Kawah Ijen pada malam hari" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section video-section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="section-label">Video Promosi</p>
+          <h2>Rasakan suasana pendakian Kawah Ijen</h2>
+          <p>Video YouTube dapat diganti sesuai kebutuhan presentasi atau tugas.</p>
+        </div>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/RZK4X5ZBw0s"
+            title="Video promosi wisata Kawah Ijen"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="paket" class="section package-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Paket Wisata</p>
+          <h2>Pilih paket wisata sesuai kebutuhan perjalanan</h2>
+          <p>Data paket berikut dirender otomatis dari JavaScript agar mudah diedit.</p>
+        </div>
+        <div id="daftarPaket" class="package-grid"></div>
+      </div>
+    </section>
+
+    <section id="pemesanan" class="section booking-section">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <p class="section-label">Form Pemesanan</p>
+          <h2>Hitung biaya reservasi secara otomatis</h2>
+          <p>
+            Isi data pemesan, pilih paket wisata, tentukan lama perjalanan, jumlah peserta, dan layanan tambahan. Sistem akan menghitung harga paket dan jumlah tagihan.
+          </p>
+          <div class="price-box">
+            <h3>Harga Layanan</h3>
+            <ul>
+              <li><span>Penginapan</span><strong>Rp1.000.000</strong></li>
+              <li><span>Transportasi</span><strong>Rp1.200.000</strong></li>
+              <li><span>Makanan</span><strong>Rp500.000</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="formPemesanan" class="booking-form" novalidate>
+          <div class="form-group">
+            <label for="namaPemesan">Nama Pemesan</label>
+            <input type="text" id="namaPemesan" placeholder="Contoh: Budi Santoso" />
+            <small class="error-message" id="errorNama"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="nomorHp">Nomor Telepon/HP</label>
+            <input type="tel" id="nomorHp" placeholder="Contoh: 08123456789" />
+            <small class="error-message" id="errorHp"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="pilihanPaket">Pilihan Paket Wisata</label>
+            <select id="pilihanPaket">
+              <option value="">-- Pilih paket wisata --</option>
+            </select>
+            <small class="error-message" id="errorPaket"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="waktuPerjalanan">Waktu Perjalanan / Hari</label>
+              <input type="number" id="waktuPerjalanan" min="1" placeholder="Contoh: 2" />
+              <small class="error-message" id="errorWaktu"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="jumlahPeserta">Jumlah Peserta</label>
+              <input type="number" id="jumlahPeserta" min="1" placeholder="Contoh: 2" />
+              <small class="error-message" id="errorPeserta"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Pilihan Layanan Paket</label>
+            <div class="checkbox-grid">
+              <label class="checkbox-card">
+                <input type="checkbox" name="layanan" value="penginapan" />
+                <span>Penginapan</span>
+                <strong>Rp1.000.000</strong>
+              </label>
+              <label class="checkbox-card">
+                <input type="checkbox" name="layanan" value="transportasi" />
+                <span>Transportasi</span>
+                <strong>Rp1.200.000</strong>
+              </label>
+              <label class="checkbox-card">
+                <input type="checkbox" name="layanan" value="makanan" />
+                <span>Makanan</span>
+                <strong>Rp500.000</strong>
+              </label>
+            </div>
+            <small class="error-message" id="errorLayanan"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="hargaPaket">Harga Paket</label>
+              <input type="text" id="hargaPaket" readonly placeholder="Rp0" />
+            </div>
+            <div class="form-group">
+              <label for="jumlahTagihan">Jumlah Tagihan</label>
+              <input type="text" id="jumlahTagihan" readonly placeholder="Rp0" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Simpan</button>
+            <button type="button" id="btnBatal" class="btn btn-muted">Batal</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section resume-section" id="resumeSection" hidden>
+      <div class="container">
+        <div id="resumePemesanan" class="resume-card"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ijen Adventure Tour</h3>
+        <p>Website simulasi reservasi paket wisata Kawah Ijen untuk project Pemrograman Web Dasar.</p>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>WhatsApp: 0812-3456-7890</p>
+        <p>Email: info@ijenadventure.test</p>
+      </div>
+      <div>
+        <h4>Alamat</h4>
+        <p>Banyuwangi, Jawa Timur, Indonesia</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Ijen Adventure Tour. Foto menggunakan sumber Wikimedia Commons, detail ada di <code>assets/img/SUMBER_GAMBAR.md</code>.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

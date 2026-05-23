@@ -1,0 +1,2 @@
+Catatan:
+Gambar pada website ini dipanggil dari URL Wikimedia Commons langsung. Jika ingin menjadikan gambar benar-benar lokal, download gambar dari daftar di SUMBER_GAMBAR.md lalu ubah URL pada css/style.css dan js/script.js menjadi path assets/img/nama-file.jpg.
