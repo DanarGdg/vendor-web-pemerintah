@@ -1,8 +1,8 @@
 const gambar = {
-  openTrip: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Kawah_Ijen_crater_lake.jpg/960px-Kawah_Ijen_crater_lake.jpg",
+  openTrip: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Blue_flames_in_the_Ijen_Caldera.jpg/1920px-Blue_flames_in_the_Ijen_Caldera.jpg",
   privateTrip: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Kawah-Ijen_Indonesia_Acidious-Lake-at_the-floor-of-the-crater-01.jpg/1280px-Kawah-Ijen_Indonesia_Acidious-Lake-at_the-floor-of-the-crater-01.jpg",
   blueFire: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Blue_fire_of_Ijen%2C_Kawah_Ijen%2C_Java%2C_Indonesia%2C_20220821_0432_9581.jpg/1280px-Blue_fire_of_Ijen%2C_Kawah_Ijen%2C_Java%2C_Indonesia%2C_20220821_0432_9581.jpg",
-  ijenBaluran: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Baluran_National_Park%2C_Banyuwangi_June_2018.jpg/1280px-Baluran_National_Park%2C_Banyuwangi_June_2018.jpg"
+  ijenBaluran: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Kawah_Ijen_crater_lake.jpg/960px-Kawah_Ijen_crater_lake.jpg"
 };
 
 const paketWisata = [
