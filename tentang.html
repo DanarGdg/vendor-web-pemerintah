@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>About Ijen Adventure - Discover Kawah Ijen</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Config -->
+    <script src="js/tailwind-config.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- Shared Component: TopNavBar -->
+<nav class="w-full sticky top-0 z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md border-b border-outline-variant/30 dark:border-outline/20 shadow-sm dark:shadow-none transition-all duration-300" id="topNav">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+        <!-- Brand -->
+        <a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity flex items-center gap-2" href="index.html">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volcano</span>
+            Ijen Adventure
+        </a>
+        <!-- Navigation Links (Desktop) -->
+        <div class="hidden md:flex space-x-8 items-center">
+            <a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="index.html">Beranda</a>
+            <a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-all duration-200" href="tentang.html">Tentang</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="paket-wisata.html">Paket</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="pemesanan.html">Pemesanan</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="kontak.html">Kontak</a>
+        </div>
+        <!-- Trailing Action -->
+        <div class="hidden md:flex">
+            <button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-DEFAULT hover:bg-primary-container hover:text-on-primary-container transition-all shadow-level-2 hover:shadow-level-3">
+                Book Now
+            </button>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button class="md:hidden text-on-surface p-2">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </div>
+</nav>
+
+<main class="w-full flex flex-col">
+    <!-- Hero Section -->
+    <section class="relative w-full h-[614px] md:h-[716px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent z-10"></div>
+            <img alt="Expansive view of Kawah Ijen crater" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjVorBW2z6bnq2kUi9TZ_OGuSugMqqf4FXQV56dAtVBw4Zf6Yg2407nCTD4AKFtjg_BKL7iH4sBR-VUz7JlOCkwKh-ZkZaYWDnWUZKekbX-tbX-XBu7PVO-27Y7k-IhSRHLWJagKw2kRwEgTjbe_n_d6621B7IyfKhYb40v7ySQGnc7vbYPlmd1kpso-xfybtZn5FBrW4VeETf7GFm21tYa88KBKtN3BtNvFdlG5o8iJ9urN4sHvWaxvxUB72FQ5md6HYhNY7ITWU">
+        </div>
+        <div class="relative z-20 text-center px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto mt-12">
+            <span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-4 block">Our Story</span>
+            <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6">
+                Beyond the Edge of the World
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                We are dedicated to unveiling the raw, majestic beauty of Kawah Ijen. An experience forged in fire, stone, and the resilient spirit of the local community.
+            </p>
+        </div>
+    </section>
+
+    <!-- Geography & History (Asymmetric Layout) -->
+    <section class="py-stack-lg md:py-[80px] w-full bg-surface">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+                <div class="md:col-span-5 order-2 md:order-1 relative z-10">
+                    <div class="bg-surface-container-lowest p-8 md:p-12 rounded-lg shadow-level-2 md:-mr-12 relative">
+                        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">A Geography Born of Extremes</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Located in East Java, Indonesia, the Ijen volcano complex is a group of composite volcanoes. The heart of this complex is the Kawah Ijen stratovolcano, renowned for its kilometer-wide turquoise-colored acidic crater lake—the largest highly acidic lake in the world.
+                        </p>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            Its history is etched into the very caldera walls, shaped by violent eruptions and centuries of continuous solfataric activity. It is a harsh, unforgiving environment that paradoxically sustains life and industry.
+                        </p>
+                        <div class="flex items-center gap-4 border-t border-outline-variant/30 pt-6">
+                            <div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined icon-fill">elevation</span>
+                            </div>
+                            <div>
+                                <p class="font-label-md text-label-md text-on-surface">Peak Elevation</p>
+                                <p class="font-body-lg text-body-lg text-primary font-semibold">2,799 m (9,183 ft)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-7 order-1 md:order-2">
+                    <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-level-2">
+                        <img alt="Geological layers of Kawah Ijen" class="w-full h-full object-cover grayscale-[20%] contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxYY9bVUmutxSCdyRzo3-OZkTDiWd17Eei5FWOLe41fR8FLmpIv-n-JrAsKLBgopAv_LnY-nNajpSTOykZKhDZBzu9C13p9LCyKXuZCkhO6rerrSwtZvvgg9IwJx3ThjU9-WD9frxiQvbTNWJCbSq6hwid9_Oakbq-1tt06h6A-wFFucrfvZ3cTbuIT416rdWbnKT7k74r4SqQ4Mp8WwG3VzXUJ_rJIbc2BNHdc2dn8aO9s44d0H7xLdwpAdoGNCQgZY1VdZBb_uI">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Phenomena (Bento/Split Layout) -->
+    <section class="py-stack-lg md:py-[100px] w-full bg-surface-container-low">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Fire &amp; Resilience</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">The defining elements of the Ijen experience are born in the dead of night and carried out through sheer human endurance.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <!-- Blue Fire Card -->
+                <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-level-2 hover:shadow-level-3 transition-all duration-300 flex flex-col">
+                    <div class="h-64 relative overflow-hidden bg-black">
+                        <img alt="Blue fire phenomenon" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy5AXujy1EMuSdy5oTJTOhp2uHFEa6thiH2MF0ot3JqbiFE7fakbCFn96vHR3bAVkySacyEQFjfQ6NucFckh3Q5YuBm5oDMAK7Sc5b31nGYPMFaggDpmuYx_O6cybccssp-fC2Rwg5xdnxN9DydoHvI0VUg4_ix3E3l3XYPm58VHQDkyjcfJSyc6xfNhX1r1fJNUqfFrCmJLbzeiazDt_TJsD9R9gTKki7sUifgkh5f_Hem7Dl3mqKdimsNuFqFa5JcHEtOQZBBZk">
+                    </div>
+                    <div class="p-8 flex-1">
+                        <div class="w-10 h-10 rounded-DEFAULT bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined">local_fire_department</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-3">The Blue Phenomenon</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Under the cover of darkness, Ijen reveals its most famous secret: electric-blue flames burning at temperatures up to 600°C. This is not lava, but ignited sulfuric gas emerging from cracks in the volcano. As the gas condenses into liquid sulfur, it continues to burn as it flows down the slopes, creating the illusion of blue lava.
+                        </p>
+                    </div>
+                </div>
+                <!-- Miners Card -->
+                <div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-level-2 hover:shadow-level-3 transition-all duration-300 flex flex-col">
+                    <div class="h-64 relative overflow-hidden">
+                        <img alt="Sulfur miners of Ijen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGiPUPFL-V2HsLzLvvdUwtT2mMuR1KknpQUusawxLySCwsHWZiLxwAV5wIx8Ds7h8ZQnqIgqj4HDGAWRIlYJJXfOxWZ2v2y0iGfRD7fY-Mg7Cjgu_1jjs7BgQVZVrsuqTe0kcN8_QoIUdJaMxrrGsjXRTA3An99ZQKtNoanxEpnST_-BBHCmMpWxaxqJkewza-ZgNMOhutuiPtMAEAPWMWwlqDO7YnjMNOCDrit-GTT42DL7IYCbSKOoluqKgI20TN1Ya-Y-J_6mI">
+                    </div>
+                    <div class="p-8 flex-1">
+                        <div class="w-10 h-10 rounded-DEFAULT bg-tertiary-container text-on-tertiary-container flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined">group</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-3">The Sulfur Miners</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Ijen is a working volcano. Every day, local miners endure acrid smoke and treacherous paths to extract "devil's gold"—blocks of pure yellow sulfur. Carrying loads of up to 90kg on their shoulders out of the steep caldera, their resilience is humbling. We operate with profound respect for these men, ensuring our tours never impede their vital livelihood.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision (Bento Grid) -->
+    <section class="py-stack-lg md:py-[100px] w-full bg-surface">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                <!-- Title Block -->
+                <div class="md:col-span-4 flex flex-col justify-center pr-8 mb-8 md:mb-0">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Our Mission &amp; Vision</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        We don't just guide; we facilitate a connection between the traveler, the mountain, and the community.
+                    </p>
+                </div>
+                <!-- Grid Items -->
+                <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+                    <!-- Vision -->
+                    <div class="bg-surface-container-high rounded-xl p-8 border border-outline-variant/30">
+                        <div class="mb-4 text-primary">
+                            <span class="material-symbols-outlined icon-fill text-[32px]">visibility</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Vision</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            To be the premier standard for sustainable, high-fidelity adventure tourism in East Java, setting benchmarks for safety, ecological respect, and local community support.
+                        </p>
+                    </div>
+                    <!-- Safety -->
+                    <div class="bg-surface-container-lowest rounded-xl p-8 shadow-level-2">
+                        <div class="mb-4 text-primary">
+                            <span class="material-symbols-outlined icon-fill text-[32px]">verified_user</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Safety First</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            The crater is beautiful but volatile. We provide professional-grade gas masks, experienced local guides, and meticulous planning to ensure absolute safety without compromising the thrill.
+                        </p>
+                    </div>
+                    <!-- Community -->
+                    <div class="bg-surface-container-lowest rounded-xl p-8 shadow-level-2">
+                        <div class="mb-4 text-primary">
+                            <span class="material-symbols-outlined icon-fill text-[32px]">handshake</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Community Impact</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            A portion of every booking directly supports the local miner welfare programs. We hire locally and source supplies from the villages at the foot of the mountain.
+                        </p>
+                    </div>
+                    <!-- Environment -->
+                    <div class="bg-surface-container-lowest rounded-xl p-8 shadow-level-2">
+                        <div class="mb-4 text-primary">
+                            <span class="material-symbols-outlined icon-fill text-[32px]">park</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Leave No Trace</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            We operate strictly under a 'Leave No Trace' policy. Our guides ensure that our footprint on the delicate high-altitude ecosystem remains invisible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-stack-lg md:py-[80px] w-full bg-surface-container-low border-t border-outline-variant/20">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="text-center mb-12">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">The Ijen Canvas</h2>
+            </div>
+            <!-- Bento Gallery Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+                <div class="col-span-2 row-span-2 rounded-xl overflow-hidden shadow-level-2 group relative">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors z-10"></div>
+                    <img alt="Wide view of crater lake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe009Xpu26h0IgftQyW_JuSiO68Z6q8ffYvjQRN3uW-yKvyTDX4ePC_9Q2uaaqYWQ5RvNSFENfrbsSDLHyrlGbfDPatGx6Jz4TkmMQC62YGnxUl4fqW6lH0YMf2NAUQpHgDP5KzHvv6RLBKbw8j9CDYlP901vryDOX9IFr-iI6FfNuy3Ab_g0hmZ4ivPZHISvGSGXDq9v7qzaH4D15pQXZm4CJJEgkc_CU8Dw96-3VRlCptvOo831uzMxR1pIIb0Awjbpuc9g7kpY">
+                </div>
+                <div class="col-span-1 row-span-1 rounded-xl overflow-hidden shadow-level-2 group relative">
+                    <img alt="Sulfur deposits" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7NoDx4lmLPbnFrTdkgCDca5BLbqxE5ku_0PVylrk0IGPkUS9jkh8giy1YxPsVAgdSl1zo5cBHxmlxtx2HZK3R6U_UDqlwWgztKlNUAsT4L1KyzdkwSVt-W9nnFusbIFR6l-XogRHP1qspjhR4lLI6_KeTEa5LZUdbwRKDYmZnlFSS6l7x2bDuEWgqi44j8WM4KRursxr8ng43qxWSjeagCeAXhLA_9sAy4HdPiQlq1-5LUSLkIJCBRL3inCxLdVx4TO1sbcU4K-Y">
+                </div>
+                <div class="col-span-1 row-span-2 rounded-xl overflow-hidden shadow-level-2 group relative">
+                    <img alt="Trekking path" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwtkSHVLqJKrG94ljJcKqyfc5MVPb9UUZBUMRSsgTC8lqfvlDxuvBIdhJPJXAJhflG0gM197MUdr6JIk3Yag22aNZ0VsuI_sfFH04Xu2NDTr5gDsHBNtBRvEvW6waQdfhhpIoH6eAGVQ29TFEmvcx6zOXvbcRwwApCS_RoKGDa_sZ3JoGiHEa8yGwl3D7g19NafDGQDlgVrkAK1w_mPH_rR9GNtDURd_EK0VIii1NkF0XgylukS3bnr4a2pWXwFTOghfRWqhGM9nc">
+                </div>
+                <div class="col-span-1 row-span-1 rounded-xl overflow-hidden shadow-level-2 group relative">
+                    <img alt="Surrounding forest" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDVxdC4dYvMV9Mc2fDo8qpKnI6X8E-G6cpz2IKpvKcVkAwPJWnD5RQjBxr-__gcSSgIpcVViIGeLyuUUrTDeCfKwqFqr3KIRnV-v5rfhtfHQ-mLcIKb3FgRSitT7eCA-7bbQLduqWRDJbbG4-IhKFzKkdqL03mcqr-euRwrBVQXWrvvUxiV6BYdzKBE8Q9rClA05lX6WEFac05LgpCk65DlwY3FqbcY7MN-nU2uWYy3Y0yAuqojRhOBY_zzgS6pYfvP6kkNv1L9ng">
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Shared Component: Footer -->
+<footer class="w-full py-stack-lg bg-secondary dark:bg-inverse-surface">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto px-margin-desktop">
+        <!-- Column 1: Brand & Copyright -->
+        <div class="flex flex-col gap-4 col-span-1 md:col-span-1">
+            <span class="font-headline-md text-headline-md font-bold text-primary-fixed">
+                Ijen Adventure
+            </span>
+            <p class="font-body-md text-body-md text-on-secondary/80 dark:text-inverse-on-surface/80 mt-auto">
+                © 2026 Ijen Adventure Tourism. All rights reserved.
+            </p>
+        </div>
+        <!-- Column 2: Links Group 1 -->
+        <div class="flex flex-col gap-2 col-span-1 md:col-span-1">
+            <a class="font-label-md text-label-md text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity" href="index.html">Beranda</a>
+            <a class="font-label-md text-label-md text-primary-fixed font-bold" href="tentang.html">Tentang</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity" href="paket-wisata.html">Paket</a>
+        </div>
+        <!-- Column 3: Links Group 2 -->
+        <div class="flex flex-col gap-2 col-span-1 md:col-span-1">
+            <a class="font-label-md text-label-md text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity" href="pemesanan.html">Pemesanan</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity" href="kontak.html">Kontak</a>
+        </div>
+        <!-- Column 4: Legal -->
+        <div class="flex flex-col gap-2 col-span-1 md:col-span-1">
+            <a class="font-label-md text-label-md text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity" href="#">Privacy Policy</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity" href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Page-specific JS -->
+<script src="js/tentang.js"></script>
+<script src="js/navbar.js"></script>
+</body>
+</html>

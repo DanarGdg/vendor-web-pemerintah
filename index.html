@@ -1,234 +1,283 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ijen Adventure Tour | Reservasi Paket Wisata Kawah Ijen</title>
-  <link rel="preconnect" href="https://upload.wikimedia.org" />
-  <link rel="stylesheet" href="css/style.css" />
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Ijen Adventure - Experience the Blue Fire</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Config -->
+    <script src="js/tailwind-config.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header">
-    <nav class="navbar container">
-      <a href="#beranda" class="brand">Ijen<span>Adventure</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">☰</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#tentang">Tentang</a></li>
-        <li><a href="#paket">Paket</a></li>
-        <li><a href="#pemesanan">Pemesanan</a></li>
-        <li><a href="#kontak">Kontak</a></li>
-      </ul>
-    </nav>
-  </header>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="bg-surface/90 backdrop-blur-md w-full sticky top-0 z-50 border-b border-outline-variant/30 shadow-sm">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+        <!-- Logo -->
+        <a class="font-headline-md text-headline-md font-bold text-primary flex items-center gap-2" href="index.html">
+            <span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">volcano</span>
+            Ijen Adventure
+        </a>
+        <!-- Desktop Nav Links -->
+        <div class="hidden md:flex items-center gap-8">
+            <a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md scale-95 duration-150 ease-in-out" href="index.html">Beranda</a>
+            <a class="text-secondary font-medium hover:text-primary transition-colors font-label-md text-label-md" href="tentang.html">Tentang</a>
+            <a class="text-secondary font-medium hover:text-primary transition-colors font-label-md text-label-md" href="paket-wisata.html">Paket</a>
+            <a class="text-secondary font-medium hover:text-primary transition-colors font-label-md text-label-md" href="pemesanan.html">Pemesanan</a>
+            <a class="text-secondary font-medium hover:text-primary transition-colors font-label-md text-label-md" href="kontak.html">Kontak</a>
+        </div>
+        <!-- Trailing Action -->
+        <div class="hidden md:flex">
+            <button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-surface-tint transition-all duration-200">
+                Book Now
+            </button>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button class="md:hidden text-on-surface">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </div>
+</nav>
 
-  <main>
-    <section id="beranda" class="hero">
-      <div class="hero-overlay"></div>
-      <div class="container hero-content">
-        <p class="eyebrow">Wisata Alam Banyuwangi</p>
-        <h1>Jelajahi Blue Fire, Sunrise, dan Danau Toska Kawah Ijen</h1>
-        <p class="hero-description">
-          Paket wisata petualangan menuju Kawah Ijen dengan layanan penginapan, transportasi, makanan, dan pemandu lokal.
+<!-- Hero Section -->
+<header class="relative w-full h-[819px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0 bg-secondary" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJPmbMfl0D0Ixj4hLZeU5GCrtytTOZxgr3sT9ZvWDn222RI489wl0JUwvLVGjcMNOqZfG3jvBrO3MLOB4g9j0Wd1lGBB60laOf5P4np8p7ZypDv84_c5m01e1Nrbt6PpMmxKN2L3DqFxByjvw10p1nvbGPpIW7aZI_wR_eNQ3TrhtMPpQ_ITGAO7Jiwl3kADlCTZZvKYqHRy4zu3qTNsb_txsS9cCKWaYuGVxxX8I0fARDG0D2Nx_ejYA-rf52tbWEuZI9hw2k8MI'); background-size: cover; background-position: center center;">
+        <div class="absolute inset-0 bg-on-secondary-fixed/50 mix-blend-multiply"></div>
+    </div>
+    <div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-[800px] flex flex-col items-center gap-stack-lg">
+        <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary drop-shadow-lg">
+            Conquer the Crater. Witness the Flame.
+        </h1>
+        <p class="font-body-lg text-body-lg text-surface-container-low max-w-[600px] drop-shadow-md">
+            Experience the world-renowned Blue Fire of Mount Ijen with expert local guides. Safe, thrilling, and unforgettable expeditions tailored for the modern adventurer.
         </p>
-        <div class="hero-actions">
-          <a href="#pemesanan" class="btn btn-primary">Pesan Sekarang</a>
-          <a href="#paket" class="btn btn-outline">Lihat Paket</a>
+        <div class="flex flex-col sm:flex-row gap-4 mt-stack-sm">
+            <button class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200">
+                Explore Packages
+            </button>
+            <button class="bg-surface/10 backdrop-blur-sm border-2 border-surface text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-surface/20 transition-all duration-200">
+                Watch the Video
+            </button>
         </div>
-      </div>
-    </section>
-
-    <section class="section stats-section">
-      <div class="container stats-grid">
-        <div class="stat-card">
-          <strong>3+</strong>
-          <span>Paket wisata</span>
-        </div>
-        <div class="stat-card">
-          <strong>24 Jam</strong>
-          <span>Trip singkat</span>
-        </div>
-        <div class="stat-card">
-          <strong>Blue Fire</strong>
-          <span>Daya tarik utama</span>
-        </div>
-        <div class="stat-card">
-          <strong>Guide</strong>
-          <span>Pemandu lokal</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="tentang" class="section about-section">
-      <div class="container about-grid">
-        <div class="about-text">
-          <p class="section-label">Tentang Kawah Ijen</p>
-          <h2>Destinasi pendakian malam dengan panorama kawah yang ikonik</h2>
-          <p>
-            Kawah Ijen adalah wisata alam di Jawa Timur yang terkenal dengan fenomena blue fire, danau kawah berwarna hijau toska, sunrise, serta aktivitas penambang belerang tradisional.
-          </p>
-          <p>
-            Website ini dibuat sebagai simulasi sistem reservasi paket wisata untuk UMKM pariwisata. Pengunjung dapat melihat paket, memilih layanan, menghitung biaya, dan melihat resume pemesanan.
-          </p>
-        </div>
-        <div class="about-gallery">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Kawah_Ijen_crater_lake.jpg/960px-Kawah_Ijen_crater_lake.jpg" alt="Danau Kawah Ijen berwarna hijau toska" />
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Blue_fire_of_Ijen%2C_Kawah_Ijen%2C_Java%2C_Indonesia%2C_20220821_0432_9581.jpg/1280px-Blue_fire_of_Ijen%2C_Kawah_Ijen%2C_Java%2C_Indonesia%2C_20220821_0432_9581.jpg" alt="Blue fire Kawah Ijen pada malam hari" />
-        </div>
-      </div>
-    </section>
-
-    <section class="section video-section">
-      <div class="container">
-        <div class="section-heading center">
-          <p class="section-label">Video Promosi</p>
-          <h2>Rasakan suasana pendakian Kawah Ijen</h2>
-        </div>
-        <div class="video-wrapper">
-          <iframe
-            src="https://www.youtube.com/embed/RZK4X5ZBw0s"
-            title="Video promosi wisata Kawah Ijen"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
-      </div>
-    </section>
-
-    <section id="paket" class="section package-section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">Paket Wisata</p>
-          <h2>Pilih paket wisata sesuai kebutuhan perjalanan</h2>
-          <p>Data paket berikut dirender otomatis dari JavaScript agar mudah diedit.</p>
-        </div>
-        <div id="daftarPaket" class="package-grid"></div>
-      </div>
-    </section>
-
-    <section id="pemesanan" class="section booking-section">
-      <div class="container booking-grid">
-        <div class="booking-info">
-          <p class="section-label">Form Pemesanan</p>
-          <h2>Hitung biaya reservasi secara otomatis</h2>
-          <p>
-            Isi data pemesan, pilih paket wisata, tentukan lama perjalanan, jumlah peserta, dan layanan tambahan. Sistem akan menghitung harga paket dan jumlah tagihan.
-          </p>
-          <div class="price-box">
-            <h3>Harga Layanan</h3>
-            <ul>
-              <li><span>Penginapan</span><strong>Rp1.000.000</strong></li>
-              <li><span>Transportasi</span><strong>Rp1.200.000</strong></li>
-              <li><span>Makanan</span><strong>Rp500.000</strong></li>
-            </ul>
-          </div>
-        </div>
-
-        <form id="formPemesanan" class="booking-form" novalidate>
-          <div class="form-group">
-            <label for="namaPemesan">Nama Pemesan</label>
-            <input type="text" id="namaPemesan" placeholder="Contoh: Budi Santoso" />
-            <small class="error-message" id="errorNama"></small>
-          </div>
-
-          <div class="form-group">
-            <label for="nomorHp">Nomor Telepon/HP</label>
-            <input type="tel" id="nomorHp" placeholder="Contoh: 08123456789" />
-            <small class="error-message" id="errorHp"></small>
-          </div>
-
-          <div class="form-group">
-            <label for="pilihanPaket">Pilihan Paket Wisata</label>
-            <select id="pilihanPaket">
-              <option value="">-- Pilih paket wisata --</option>
-            </select>
-            <small class="error-message" id="errorPaket"></small>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="waktuPerjalanan">Waktu Perjalanan / Hari</label>
-              <input type="number" id="waktuPerjalanan" min="1" placeholder="Contoh: 2" />
-              <small class="error-message" id="errorWaktu"></small>
-            </div>
-
-            <div class="form-group">
-              <label for="jumlahPeserta">Jumlah Peserta</label>
-              <input type="number" id="jumlahPeserta" min="1" placeholder="Contoh: 2" />
-              <small class="error-message" id="errorPeserta"></small>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label>Pilihan Layanan Paket</label>
-            <div class="checkbox-grid">
-              <label class="checkbox-card">
-                <input type="checkbox" name="layanan" value="penginapan" />
-                <span>Penginapan</span>
-                <strong>Rp1.000.000</strong>
-              </label>
-              <label class="checkbox-card">
-                <input type="checkbox" name="layanan" value="transportasi" />
-                <span>Transportasi</span>
-                <strong>Rp1.200.000</strong>
-              </label>
-              <label class="checkbox-card">
-                <input type="checkbox" name="layanan" value="makanan" />
-                <span>Makanan</span>
-                <strong>Rp500.000</strong>
-              </label>
-            </div>
-            <small class="error-message" id="errorLayanan"></small>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="hargaPaket">Harga Paket</label>
-              <input type="text" id="hargaPaket" readonly placeholder="Rp0" />
-            </div>
-            <div class="form-group">
-              <label for="jumlahTagihan">Jumlah Tagihan</label>
-              <input type="text" id="jumlahTagihan" readonly placeholder="Rp0" />
-            </div>
-          </div>
-
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary">Simpan</button>
-            <button type="button" id="btnBatal" class="btn btn-muted">Batal</button>
-          </div>
-        </form>
-      </div>
-    </section>
-
-    <section class="section resume-section" id="resumeSection" hidden>
-      <div class="container">
-        <div id="resumePemesanan" class="resume-card"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer id="kontak" class="footer">
-    <div class="container footer-grid">
-      <div>
-        <h3>Ijen Adventure Tour</h3>
-        <p>Website simulasi reservasi paket wisata Kawah Ijen untuk project Pemrograman Web Dasar.</p>
-      </div>
-      <div>
-        <h4>Kontak</h4>
-        <p>WhatsApp: 0812-3456-7890</p>
-        <p>Email: info@ijenadventure.test</p>
-      </div>
-      <div>
-        <h4>Alamat</h4>
-        <p>Banyuwangi, Jawa Timur, Indonesia</p>
-      </div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2026 Ijen Adventure Tour.</p>
-    </div>
-  </footer>
+</header>
 
-  <script src="js/script.js"></script>
+<!-- Value Propositions -->
+<section class="py-stack-lg md:py-24 bg-surface-container-lowest relative z-20 -mt-10 mx-margin-mobile md:mx-margin-desktop rounded-xl shadow-[0_4px_16px_rgba(31,41,55,0.08)]">
+    <div class="max-w-container-max mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <div class="flex flex-col items-center text-center gap-stack-md group">
+            <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+                <span class="material-symbols-outlined text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">local_fire_department</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-on-surface">The Blue Fire Experience</h3>
+            <p class="font-body-md text-body-md text-secondary">
+                Witness the rare phenomenon of ignited sulfuric gas, glowing an ethereal blue under the night sky. A truly once-in-a-lifetime spectacle.
+            </p>
+        </div>
+        <div class="flex flex-col items-center text-center gap-stack-md group">
+            <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+                <span class="material-symbols-outlined text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">explore</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-on-surface">Local Expertise</h3>
+            <p class="font-body-md text-body-md text-secondary">
+                Trek with certified, indigenous guides who know every inch of the volcano, ensuring your safety and enriching your journey with local lore.
+            </p>
+        </div>
+        <div class="flex flex-col items-center text-center gap-stack-md group">
+            <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+                <span class="material-symbols-outlined text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">event_available</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-on-surface">Hassle-free Booking</h3>
+            <p class="font-body-md text-body-md text-secondary">
+                From hotel transfers to professional gas masks, we handle all logistics. Simply arrive with an adventurous spirit and we take care of the rest.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Packages -->
+<section class="py-24 bg-background">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Featured Expeditions</h2>
+                <p class="font-body-md text-body-md text-secondary">Select the journey that matches your ambition.</p>
+            </div>
+            <a class="hidden md:flex items-center gap-2 text-primary font-label-md text-label-md hover:underline" href="paket-wisata.html">
+                View All Packages <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <!-- Package Card 1 -->
+            <div class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant/30 shadow-[0_4px_16px_rgba(63,70,92,0.08)] hover:shadow-[0_8px_24px_rgba(63,70,92,0.12)] hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                <div class="relative h-64 bg-secondary">
+                    <img alt="Ijen Crater" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0d6WgiTm9qnxRAgJwEHWpQPnw-ybHyGZg5-ljyRIIkx5CPXleFM6r76vs5MEEO5ev0Co8Ve8YpO-iODbLZx4Y43lhrUm1cLjTfdtCmWMDXpog_D-tzD-Rb4raqoL40GQaWipYdKW-J160So4a7TnuHff2pOW20LYqJfbApcTtCylLNhZiyawGAay9k8NJOnH2mdFqZaUNE9YhyJdF5BDeudfgkAqkkLeSIak5SyTJvI1zPUsOmBixnIRWDNnch97RUWFnYwddzXU">
+                    <div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur text-primary-fixed-dim font-label-md text-[12px] px-3 py-1 rounded-full uppercase tracking-wider">
+                        Moderate
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Midnight Blue Fire Trek</h3>
+                    <p class="font-body-md text-body-md text-secondary mb-6 flex-grow line-clamp-3">Our classic expedition. Depart at midnight to catch the mesmerizing blue flames before ascending to the rim for a spectacular sunrise over the acid lake.</p>
+                    <div class="flex items-center justify-between gap-4 mt-8">
+                        <span class="font-headline-md text-[20px] text-primary">Mulai dari Rp 425.000</span>
+                        <button class="bg-surface-container hover:bg-surface-variant text-on-surface font-label-md text-label-md px-4 py-2 rounded transition-colors">
+                            Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Package Card 2 -->
+            <div class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant/30 shadow-[0_4px_16px_rgba(63,70,92,0.08)] hover:shadow-[0_8px_24px_rgba(63,70,92,0.12)] hover:-translate-y-1 transition-all duration-300 flex flex-col relative">
+                <!-- Popular Badge -->
+                <div class="absolute top-0 right-0 bg-primary text-on-primary font-label-md text-[12px] px-4 py-1 rounded-bl-lg z-10 shadow-sm">
+                    Most Popular
+                </div>
+                <div class="relative h-64 bg-secondary">
+                    <img alt="Ijen Sunrise" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuColppt9eAbYgt1DEX2U18Rg8LBnfDI7gY-guYGYK4MEobWdLvNTzHnHk7zoDLlDRjwG-cwX2iIn9GFmbqgCdI4GVQ8OI2xwhUNaYBa8Y0-uNyd73iAe1hs1NR2lWi6XZztjg8yjVKwfTOANY5tQK_yIy-ZRGs9wb04tProaKlzFguTv5qqVM-RktEeaBFEZSsoA18mhcQbVxEHq0l_tl5HHOF-iBspFluz-boVuUlKykUCynrIH67Ch_Ryw0UvX8cuqfhn8PpNIzU">
+                    <div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur text-error/80 font-label-md text-[12px] px-3 py-1 rounded-full uppercase tracking-wider font-semibold">
+                        Challenging
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">2-Day Ijen &amp; Bromo Combo</h3>
+                    <p class="font-body-md text-body-md text-secondary mb-6 flex-grow line-clamp-3">The ultimate East Java volcanic adventure. Conquer both the mystic Blue Fire of Ijen and the iconic sunrise panorama of Mount Bromo in one seamless journey.</p>
+                    <div class="flex items-center justify-between gap-4 mt-8">
+                        <span class="font-headline-md text-[20px] text-primary">Mulai dari Rp 750.000</span>
+                        <button class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded hover:bg-surface-tint transition-colors">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Package Card 3 -->
+            <div class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant/30 shadow-[0_4px_16px_rgba(63,70,92,0.08)] hover:shadow-[0_8px_24px_rgba(63,70,92,0.12)] hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                <div class="relative h-64 bg-secondary">
+                    <img alt="Ijen Miners" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi5_QmYMImAPaOLLQEGqjhnm4HRd9VQMUVfuY_J_qVvNDoaRLfHfe_6_bU3hRnAqUr8_J-9Rv6ZwScP_vyDrtfUesjgC26tmFhWtFYQUMAmSDtX_M4xyjUrEH10iwdnbKG-owsTN5-lFtSKZ62Nan975cAZl6EY_LAAyfjZauvn9Y2V9M5EPe49xJga39PTVr9QSfruHvG-aiGwhZLvOsSMB8fxwa6RmHfWYvevPWnavasQpGiLeq-Ss0I3IlpQaH_pOAmTk_0S4Q">
+                    <div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur text-primary-fixed-dim font-label-md text-[12px] px-3 py-1 rounded-full uppercase tracking-wider">
+                        Easy / Cultural
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Daylight Crater &amp; Culture</h3>
+                    <p class="font-body-md text-body-md text-secondary mb-6 flex-grow line-clamp-3">A more relaxed daylight trek focusing on the stunning turquoise lake and witnessing the incredible resilience of the traditional sulfur miners.</p>
+                    <div class="flex items-center justify-between gap-4 mt-8">
+                        <span class="font-headline-md text-[20px] text-primary">Mulai dari Rp 549.000</span>
+                        <button class="bg-surface-container hover:bg-surface-variant text-on-surface font-label-md text-label-md px-4 py-2 rounded transition-colors">
+                            Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 text-center md:hidden">
+            <button class="border-2 border-outline-variant text-on-surface font-label-md text-label-md px-6 py-3 rounded w-full">
+                View All Packages
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Video Promosi -->
+<section class="py-24 bg-surface-container-low">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="text-center mb-12">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Video Promosi</h2>
+            <p class="font-body-md text-body-md text-secondary">Saksikan keindahan alam dan petualangan tak terlupakan di Kawah Ijen melalui lensa kamera.</p>
+        </div>
+        <div class="max-w-4xl mx-auto">
+            <div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-xl">
+                <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/RZK4X5ZBw0s" title="Ijen Adventure Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Teaser -->
+<section class="py-24 bg-surface-container-low">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-center">
+        <div class="order-2 md:order-1 relative rounded-xl overflow-hidden shadow-[0_8px_24px_rgba(63,70,92,0.12)]">
+            <div class="aspect-[4/5] bg-secondary">
+                <img alt="Trekking Guide" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLWm70zQVGUpyD9_aZzn17TAGszkiwlV6p3mArN77qc_kqyKEHReIMINFTDW7yXfKNnhT-p1v6DrBy4eNp4_RkTDIdeg-yYZMmGSWTH0a2QGAQ1LBxpJBWaSHh2ztXEMrFMw0OU-IKCOwc4FqffXHxNzgcLqhxyysMc9Cjr-A-3QmXKHcHu_ncDjqN46Xj2QERBgN_HUDca-pQ96DZlbmglLC8HkXbO124rmtXdqPaR0H03nFqNN_vjp1iiQKAhrR5ZN0nHoEcXok">
+            </div>
+        </div>
+        <div class="order-1 md:order-2 flex flex-col gap-stack-md">
+            <span class="font-label-md text-label-md text-primary tracking-widest uppercase">Our Ethos</span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">Guided by nature, driven by safety.</h2>
+            <p class="font-body-lg text-body-lg text-secondary mb-4">
+                Ijen Adventure was founded on a simple principle: to share the raw beauty of East Java's volcanic landscapes without compromising on comfort or safety.
+            </p>
+            <p class="font-body-md text-body-md text-secondary">
+                We believe that true adventure requires meticulous planning. Our team of certified local experts ensures that every step of your journey is calculated, allowing you to immerse yourself fully in the awe-inspiring environment of the crater. We don't just guide; we host your experience in the wild.
+            </p>
+            <div class="mt-stack-lg">
+                <a href="tentang.html" class="border-2 border-on-secondary-fixed-variant text-on-secondary-fixed-variant font-label-md text-label-md px-8 py-3 rounded hover:bg-on-secondary-fixed-variant hover:text-on-secondary transition-colors duration-200 inline-block">
+                    Read Our Story
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-secondary dark:bg-inverse-surface w-full py-stack-lg">
+    <div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+        <!-- Brand Column -->
+        <div class="flex flex-col gap-4">
+            <a class="font-headline-md text-headline-md font-bold text-primary-fixed flex items-center gap-2" href="index.html">
+                <span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">volcano</span>
+                Ijen Adventure
+            </a>
+            <p class="font-body-md text-body-md text-on-secondary/80 dark:text-inverse-on-surface/80 mt-2">
+                Premium guided expeditions to the heart of East Java's volcanic wonders.
+            </p>
+        </div>
+        <!-- Quick Links -->
+        <div class="flex flex-col gap-3">
+            <h4 class="font-headline-md text-[18px] text-on-secondary font-semibold mb-2">Explore</h4>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="index.html">Beranda</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="tentang.html">Tentang</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="paket-wisata.html">Paket</a>
+        </div>
+        <!-- Support Links -->
+        <div class="flex flex-col gap-3">
+            <h4 class="font-headline-md text-[18px] text-on-secondary font-semibold mb-2">Support</h4>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="pemesanan.html">Pemesanan</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="kontak.html">Kontak</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="#">Privacy Policy</a>
+            <a class="font-label-md text-label-md text-on-secondary/80 hover:text-primary-fixed transition-colors hover:opacity-80" href="#">Terms of Service</a>
+        </div>
+        <!-- Contact/Newsletter -->
+        <div class="flex flex-col gap-4">
+            <h4 class="font-headline-md text-[18px] text-on-secondary font-semibold mb-2">Stay Updated</h4>
+            <div class="flex">
+                <input class="bg-surface-container-highest/20 border border-outline/30 text-on-secondary px-4 py-2 rounded-l focus:outline-none focus:border-primary-fixed w-full font-body-md" placeholder="Your email address" type="email">
+                <button class="bg-primary-fixed text-on-primary-fixed px-4 py-2 rounded-r font-label-md hover:opacity-90 transition-opacity">
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+            </div>
+        </div>
+        <!-- Copyright -->
+        <div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-outline/20 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-4">
+            <span class="font-body-md text-body-md text-on-secondary/60">
+                © 2026 Ijen Adventure Tourism. All rights reserved.
+            </span>
+            <div class="flex gap-4">
+                <a class="text-on-secondary/80 hover:text-primary-fixed transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+                <a class="text-on-secondary/80 hover:text-primary-fixed transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/navbar.js"></script>
 </body>
 </html>
