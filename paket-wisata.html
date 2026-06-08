@@ -47,10 +47,10 @@
             </div>
             <!-- Trailing Action -->
             <div class="hidden md:block">
-                <button
-                    class="bg-primary hover:bg-surface-tint transition-all duration-200 text-on-primary font-label-md text-label-md px-6 py-3 rounded flex items-center gap-2 shadow-sm">
-                    Book Now
-                </button>
+                <a
+                    class="bg-primary hover:bg-surface-tint transition-all duration-200 text-on-primary font-label-md text-label-md px-6 py-3 rounded flex items-center gap-2 shadow-sm" href="pemesanan.html">
+                    Pesan Sekarang
+                </a>
             </div>
             <!-- Mobile Menu Toggle -->
             <button class="md:hidden text-on-surface p-2">
@@ -86,22 +86,208 @@
                 </button>
                 <button
                     class="filter-btn bg-surface-container hover:bg-surface-variant text-on-surface px-6 py-2 rounded-full font-label-md text-label-md border border-outline-variant/50 transition-all"
-                    data-filter="open">
-                    Open Trip
+                    data-filter="ijen">
+                    Paket Ijen
                 </button>
                 <button
                     class="filter-btn bg-surface-container hover:bg-surface-variant text-on-surface px-6 py-2 rounded-full font-label-md text-label-md border border-outline-variant/50 transition-all"
                     data-filter="private">
-                    Private Trip
+                    Trip Privat
+                </button>
+                <button
+                    class="filter-btn bg-surface-container hover:bg-surface-variant text-on-surface px-6 py-2 rounded-full font-label-md text-label-md border border-outline-variant/50 transition-all"
+                    data-filter="kombinasi">
+                    Paket Kombinasi
+                </button>
+                <button
+                    class="filter-btn bg-surface-container hover:bg-surface-variant text-on-surface px-6 py-2 rounded-full font-label-md text-label-md border border-outline-variant/50 transition-all"
+                    data-filter="budaya">
+                    Budaya &amp; Edukasi
                 </button>
             </div>
 
             <!-- Grid Layout -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="packages-grid">
-                <!-- Card 1: Open Trip Ijen -->
                 <article
                     class="package-card flex flex-col bg-surface-container-lowest rounded-xl shadow-ambient hover:shadow-ambient-hover hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-outline-variant/20 group"
-                    data-category="open">
+                    data-category="ijen">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img alt="Fenomena Blue Fire di Kawah Ijen"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                            src="assets/Blue_flames_in_the_Ijen_Caldera.jpg">
+                        <div
+                            class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            <span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+                            Paket Unggulan
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Trekking Midnight Blue Fire</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-3">Ekspedisi klasik berangkat tengah malam untuk menyaksikan fenomena Blue Fire, lalu menikmati matahari terbit di area kawah.</p>
+                        <div
+                            class="flex items-center gap-4 text-on-surface-variant mb-4 border-b border-outline-variant/30 pb-4">
+                            <div class="flex items-center gap-1 font-body-md text-sm">
+                                <span class="material-symbols-outlined text-[18px]">schedule</span>
+                                1 Malam
+                            </div>
+                            <div class="flex items-center gap-1 font-body-md text-sm">
+                                <span class="material-symbols-outlined text-[18px]">location_on</span>
+                                Kawah Ijen
+                            </div>
+                        </div>
+                        <ul class="flex-1 space-y-2 mb-6">
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Pemandu lokal berpengalaman</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Tiket masuk kawasan Ijen</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Peminjaman masker gas dan senter</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Pendampingan sampai area kawah</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex items-end justify-between pt-4 border-t border-outline-variant/20">
+                            <div>
+                                <p class="font-label-md text-xs text-on-surface-variant mb-1">Mulai dari</p>
+                                <p class="font-headline-md text-xl text-primary font-bold">Rp 425.000<span
+                                        class="font-body-md text-sm font-normal text-on-surface-variant">/pax</span></p>
+                            </div>
+                            <a href="pemesanan.html"
+                                class="bg-primary hover:bg-surface-tint text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md transition-colors shadow-sm">
+                                Pilih
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article
+                    class="package-card flex flex-col bg-surface-container-lowest rounded-xl shadow-ambient hover:shadow-ambient-hover hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-outline-variant/20 group"
+                    data-category="kombinasi">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img alt="Perjalanan kombinasi Ijen dan Bromo"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                            src="assets/2daytrip.jpeg">
+                        <div
+                            class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            <span class="material-symbols-outlined text-[16px]">stars</span>
+                            Paket Kombinasi
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Kombo 2 Hari Ijen &amp; Bromo</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-3">Paket dua destinasi gunung berapi populer di Jawa Timur: Blue Fire Ijen dan panorama matahari terbit Bromo.</p>
+                        <div
+                            class="flex items-center gap-4 text-on-surface-variant mb-4 border-b border-outline-variant/30 pb-4">
+                            <div class="flex items-center gap-1 font-body-md text-sm">
+                                <span class="material-symbols-outlined text-[18px]">schedule</span>
+                                2 Hari 1 Malam
+                            </div>
+                            <div class="flex items-center gap-1 font-body-md text-sm">
+                                <span class="material-symbols-outlined text-[18px]">directions_car</span>
+                                Ijen &amp; Bromo
+                            </div>
+                        </div>
+                        <ul class="flex-1 space-y-2 mb-6">
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Transportasi antardestinasi</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Pemandu lokal di setiap destinasi</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Tiket masuk Ijen dan Bromo</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Jadwal perjalanan lebih lengkap</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex items-end justify-between pt-4 border-t border-outline-variant/20">
+                            <div>
+                                <p class="font-label-md text-xs text-on-surface-variant mb-1">Mulai dari</p>
+                                <p class="font-headline-md text-xl text-primary font-bold">Rp 750.000<span
+                                        class="font-body-md text-sm font-normal text-on-surface-variant">/pax</span></p>
+                            </div>
+                            <a href="pemesanan.html"
+                                class="bg-primary hover:bg-surface-tint text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md transition-colors shadow-sm">
+                                Pilih
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article
+                    class="package-card flex flex-col bg-surface-container-lowest rounded-xl shadow-ambient hover:shadow-ambient-hover hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-outline-variant/20 group"
+                    data-category="budaya">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img alt="Penambang belerang di Kawah Ijen"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                            src="assets/miner.jpeg">
+                        <div
+                            class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            <span class="material-symbols-outlined text-[16px]">groups</span>
+                            Budaya &amp; Edukasi
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Kawah &amp; Budaya Siang Hari</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-3">Pendakian siang yang lebih santai untuk menikmati danau kawah, lanskap vulkanik, dan kisah para penambang belerang.</p>
+                        <div
+                            class="flex items-center gap-4 text-on-surface-variant mb-4 border-b border-outline-variant/30 pb-4">
+                            <div class="flex items-center gap-1 font-body-md text-sm">
+                                <span class="material-symbols-outlined text-[18px]">schedule</span>
+                                1 Hari
+                            </div>
+                            <div class="flex items-center gap-1 font-body-md text-sm">
+                                <span class="material-symbols-outlined text-[18px]">explore</span>
+                                Kawah Ijen
+                            </div>
+                        </div>
+                        <ul class="flex-1 space-y-2 mb-6">
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Cocok untuk pemula</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Fokus pada edukasi budaya lokal</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Pemandu lokal berpengalaman</span>
+                            </li>
+                            <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
+                                <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                <span>Dokumentasi spot terbaik</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex items-end justify-between pt-4 border-t border-outline-variant/20">
+                            <div>
+                                <p class="font-label-md text-xs text-on-surface-variant mb-1">Mulai dari</p>
+                                <p class="font-headline-md text-xl text-primary font-bold">Rp 549.000<span
+                                        class="font-body-md text-sm font-normal text-on-surface-variant">/pax</span></p>
+                            </div>
+                            <a href="pemesanan.html"
+                                class="bg-primary hover:bg-surface-tint text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md transition-colors shadow-sm">
+                                Pilih
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article
+                    class="package-card flex flex-col bg-surface-container-lowest rounded-xl shadow-ambient hover:shadow-ambient-hover hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-outline-variant/20 group"
+                    data-category="ijen">
                     <div class="relative aspect-video overflow-hidden">
                         <img alt="Pemandangan Kawah Ijen"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -109,11 +295,12 @@
                         <div
                             class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
                             <span class="material-symbols-outlined text-[16px]">group</span>
-                            Open Trip
+                            Trip Gabungan
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
-                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Open Trip Kawah Ijen</h2>
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Trip Gabungan Kawah Ijen</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-3">Pilihan hemat untuk bergabung bersama peserta lain dalam perjalanan malam menuju Kawah Ijen.</p>
                         <div
                             class="flex items-center gap-4 text-on-surface-variant mb-4 border-b border-outline-variant/30 pb-4">
                             <div class="flex items-center gap-1 font-body-md text-sm">
@@ -128,19 +315,19 @@
                         <ul class="flex-1 space-y-2 mb-6">
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Transportasi PP (Banyuwangi Kota)</span>
+                                <span>Transportasi PP dari Banyuwangi Kota</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Tiket Masuk &amp; Asuransi</span>
+                                <span>Tiket masuk dan asuransi</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Guide Lokal Berpengalaman</span>
+                                <span>Pemandu lokal berpengalaman</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Peminjaman Masker Gas &amp; Senter</span>
+                                <span>Peminjaman masker gas dan senter</span>
                             </li>
                         </ul>
                         <div class="mt-auto flex items-end justify-between pt-4 border-t border-outline-variant/20">
@@ -149,30 +336,30 @@
                                 <p class="font-headline-md text-xl text-primary font-bold">Rp 250.000<span
                                         class="font-body-md text-sm font-normal text-on-surface-variant">/pax</span></p>
                             </div>
-                            <button
+                            <a href="pemesanan.html"
                                 class="bg-primary hover:bg-surface-tint text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md transition-colors shadow-sm">
                                 Pilih
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Card 2: Private Trip Ijen -->
                 <article
                     class="package-card flex flex-col bg-surface-container-lowest rounded-xl shadow-ambient hover:shadow-ambient-hover hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-outline-variant/20 group"
                     data-category="private">
                     <div class="relative aspect-video overflow-hidden">
-                        <img alt="Pendaki di Ijen"
+                        <img alt="Pendaki di jalur Kawah Ijen"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuC97Rof2T55MBu4YmOP88mkTkbI1mr_X9CoJAcWQcmsgXd_dEvExk8QjyLV9v1JE4vY9Tb8O9_B1lybP3CbyEWl-kDR-gfcdD9da8Y7krUBtgEkRXejqGbl20akQOCYyGmri7pdTOTeY8wQ9m30b0KGFcEcis8BFLww7OXdYQW7GOUprER-rRNDQJ5nXe2BClVUJmL2CbqGaxsqI69XJuGjQEmCGXu_bjQ3WiLD3sRNyzP-B1rZHq5AKt45zPw43WjvVe3fE60o7Lg">
                         <div
-                            class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
                             <span class="material-symbols-outlined text-[16px]">person</span>
-                            Private Trip
+                            Trip Privat
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
-                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Private Trip Kawah Ijen</h2>
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Trip Privat Kawah Ijen</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-3">Perjalanan pribadi dengan jadwal lebih fleksibel, cocok untuk pasangan, keluarga, atau rombongan kecil.</p>
                         <div
                             class="flex items-center gap-4 text-on-surface-variant mb-4 border-b border-outline-variant/30 pb-4">
                             <div class="flex items-center gap-1 font-body-md text-sm">
@@ -187,19 +374,19 @@
                         <ul class="flex-1 space-y-2 mb-6">
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Mobil Private (Avanza/Innova)</span>
+                                <span>Mobil privat Avanza atau Innova</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Tiket Masuk &amp; Asuransi</span>
+                                <span>Tiket masuk dan asuransi</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Private Guide Eksklusif</span>
+                                <span>Pemandu privat eksklusif</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Masker Gas, Senter, &amp; Air Mineral</span>
+                                <span>Masker gas, senter, dan air mineral</span>
                             </li>
                         </ul>
                         <div class="mt-auto flex items-end justify-between pt-4 border-t border-outline-variant/20">
@@ -208,31 +395,30 @@
                                 <p class="font-headline-md text-xl text-primary font-bold">Rp 650.000<span
                                         class="font-body-md text-sm font-normal text-on-surface-variant">/pax</span></p>
                             </div>
-                            <button
+                            <a href="pemesanan.html"
                                 class="bg-primary hover:bg-surface-tint text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md transition-colors shadow-sm">
                                 Pilih
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Card 3: Combo Ijen Baluran -->
                 <article
                     class="package-card flex flex-col bg-surface-container-lowest rounded-xl shadow-ambient hover:shadow-ambient-hover hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-outline-variant/20 group"
-                    data-category="private">
+                    data-category="kombinasi">
                     <div class="relative aspect-video overflow-hidden">
                         <img alt="Savana Baluran"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMiwvZhWS5bcF3tKZfc81OdQGpLfztA3xlYU2HfAvcg2huCi7qYcZVKBFkB2Fi3S9XZVtuqOhLn0T9rJRQ9lbotVD91lxUXWFO-jD2NW8u0C2EA3Xmys41UJ2okh2fFgRZEL4NcFxLEvD7nLjGTUMCYiPbh44MtpPx5zUiLFZhKFy0eWiaWm_RNDup4tuctP4gSt4Tr7bBfE3dhMcjWJXaOOx659R6uZ1L7bHF0GZDEMY3xT2GT-ZXrPhNeH9edPON-kIuCzNvStM">
                         <div
-                            class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
-                            <span class="material-symbols-outlined text-[16px]">stars</span>
-                            Combo Trip
+                            class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-[12px] flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            <span class="material-symbols-outlined text-[16px]">park</span>
+                            Paket Kombinasi
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col">
-                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Ijen &amp; Baluran Explorer
-                        </h2>
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Eksplorasi Ijen &amp; Baluran</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-3">Gabungan petualangan Blue Fire Ijen dan lanskap savana Baluran untuk pengalaman alam yang lebih beragam.</p>
                         <div
                             class="flex items-center gap-4 text-on-surface-variant mb-4 border-b border-outline-variant/30 pb-4">
                             <div class="flex items-center gap-1 font-body-md text-sm">
@@ -241,25 +427,25 @@
                             </div>
                             <div class="flex items-center gap-1 font-body-md text-sm">
                                 <span class="material-symbols-outlined text-[18px]">directions_car</span>
-                                Private
+                                Ijen &amp; Baluran
                             </div>
                         </div>
                         <ul class="flex-1 space-y-2 mb-6">
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Eksplorasi Ijen (Blue Fire) &amp; Savana Bekol</span>
+                                <span>Eksplorasi Ijen dan Savana Bekol</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Transportasi Private Nyaman</span>
+                                <span>Transportasi privat nyaman</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Semua Tiket Masuk Destinasi</span>
+                                <span>Semua tiket masuk destinasi</span>
                             </li>
                             <li class="flex items-start gap-2 font-body-md text-on-surface-variant">
                                 <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
-                                <span>Makan Pagi / Snack</span>
+                                <span>Makan pagi atau camilan perjalanan</span>
                             </li>
                         </ul>
                         <div class="mt-auto flex items-end justify-between pt-4 border-t border-outline-variant/20">
@@ -268,10 +454,10 @@
                                 <p class="font-headline-md text-xl text-primary font-bold">Rp 850.000<span
                                         class="font-body-md text-sm font-normal text-on-surface-variant">/pax</span></p>
                             </div>
-                            <button
+                            <a href="pemesanan.html"
                                 class="bg-primary hover:bg-surface-tint text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md transition-colors shadow-sm">
                                 Pilih
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </article>
@@ -288,7 +474,7 @@
                     Ijen Adventure
                 </div>
                 <p class="font-body-md text-body-md text-on-secondary/80 dark:text-inverse-on-surface/80">
-                    © 2026 Ijen Adventure Tourism. All rights reserved.
+                    © 2026 Ijen Adventure. Hak cipta dilindungi undang-undang.
                 </p>
             </div>
             <!-- Links Column 1 -->
@@ -317,11 +503,11 @@
             <div class="col-span-1 flex flex-col gap-3">
                 <h3
                     class="font-label-md text-label-md text-on-secondary dark:text-inverse-on-surface uppercase tracking-wider opacity-60 mb-2">
-                    Legal</h3>
+                    Legalitas</h3>
                 <a class="text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed hover:opacity-80 transition-all font-body-md text-body-md"
-                    href="#">Privacy Policy</a>
+                    href="#">Kebijakan Privasi</a>
                 <a class="text-on-secondary/80 dark:text-inverse-on-surface/80 hover:text-primary-fixed hover:opacity-80 transition-all font-body-md text-body-md"
-                    href="#">Terms of Service</a>
+                    href="#">Syarat &amp; Ketentuan</a>
             </div>
         </div>
     </footer>

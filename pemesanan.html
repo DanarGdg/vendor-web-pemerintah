@@ -36,9 +36,9 @@
         </div>
         <!-- Trailing Action -->
         <div class="hidden md:flex">
-            <button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-surface-tint transition-all duration-200">
-                Book Now
-            </button>
+            <a class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-surface-tint transition-all duration-200" href="#booking-form">
+                Pesan Sekarang
+            </a>
         </div>
         <!-- Mobile Menu Toggle -->
         <button class="md:hidden text-on-surface">
@@ -58,7 +58,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
                 <div>
                     <label class="block font-label-md text-label-md text-on-surface mb-stack-sm" for="fullname">Nama Lengkap</label>
-                    <input class="w-full border border-outline-variant rounded p-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all font-body-md text-body-md bg-surface-bright" id="fullname" placeholder="John Doe" type="text"/>
+                    <input class="w-full border border-outline-variant rounded p-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all font-body-md text-body-md bg-surface-bright" id="fullname" placeholder="Budi Santoso" type="text"/>
                 </div>
                 <div>
                     <label class="block font-label-md text-label-md text-on-surface mb-stack-sm" for="phone">Nomor Telepon</label>
@@ -79,52 +79,94 @@
             <!-- Package Selection (Visual Grid) -->
             <div>
                 <label class="block font-headline-md text-headline-md text-primary mb-stack-md border-b border-outline-variant/30 pb-2">Pilihan Paket</label>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <!-- Option 1 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
                     <div class="relative">
-                        <input class="package-radio hidden" data-name="Ijen Blue Fire Trek" id="pkg-1" name="package" type="radio" value="750000"/>
+                        <input class="package-radio hidden" data-name="Trekking Midnight Blue Fire" id="pkg-1" name="package" type="radio" value="425000"/>
                         <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-1">
                             <div class="relative h-32 bg-secondary">
-                                <img alt="Midnight Blue Fire Trek" class="w-full h-full object-cover" src="assets/Blue_flames_in_the_Ijen_Caldera.jpg"/>
+                                <img alt="Fenomena Blue Fire di Kawah Ijen" class="w-full h-full object-cover" src="assets/Blue_flames_in_the_Ijen_Caldera.jpg"/>
                                 <div class="check-icon absolute top-2 right-2 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center opacity-0 scale-50 transition-all duration-200 shadow-sm">
                                     <span class="material-symbols-outlined text-[16px]">check</span>
                                 </div>
                             </div>
                             <div class="p-4 flex flex-col gap-2">
-                                <h4 class="font-label-md text-label-md text-on-surface">Ijen Blue Fire Trek</h4>
+                                <h4 class="font-label-md text-label-md text-on-surface">Trekking Midnight Blue Fire</h4>
+                                <span class="font-headline-md text-[18px] text-primary">Rp 425.000</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="relative">
+                        <input class="package-radio hidden" data-name="Kombo 2 Hari Ijen &amp; Bromo" id="pkg-2" name="package" type="radio" value="750000"/>
+                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-2">
+                            <div class="relative h-32 bg-secondary">
+                                <img alt="Perjalanan kombinasi Ijen dan Bromo" class="w-full h-full object-cover" src="assets/2daytrip.jpeg"/>
+                                <div class="check-icon absolute top-2 right-2 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center opacity-0 scale-50 transition-all duration-200 shadow-sm">
+                                    <span class="material-symbols-outlined text-[16px]">check</span>
+                                </div>
+                            </div>
+                            <div class="p-4 flex flex-col gap-2">
+                                <h4 class="font-label-md text-label-md text-on-surface">Kombo 2 Hari Ijen &amp; Bromo</h4>
                                 <span class="font-headline-md text-[18px] text-primary">Rp 750.000</span>
                             </div>
                         </label>
                     </div>
-                    <!-- Option 2 -->
                     <div class="relative">
-                        <input class="package-radio hidden" data-name="2-Day Ijen &amp; Bromo Combo" id="pkg-2" name="package" type="radio" value="2500000"/>
-                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-2">
+                        <input class="package-radio hidden" data-name="Kawah &amp; Budaya Siang Hari" id="pkg-3" name="package" type="radio" value="549000"/>
+                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-3">
                             <div class="relative h-32 bg-secondary">
-                                <img alt="2-Day Ijen &amp; Bromo Combo" class="w-full h-full object-cover" src="assets/2daytrip.jpeg"/>
+                                <img alt="Penambang belerang di Kawah Ijen" class="w-full h-full object-cover" src="assets/miner.jpeg"/>
                                 <div class="check-icon absolute top-2 right-2 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center opacity-0 scale-50 transition-all duration-200 shadow-sm">
                                     <span class="material-symbols-outlined text-[16px]">check</span>
                                 </div>
                             </div>
                             <div class="p-4 flex flex-col gap-2">
-                                <h4 class="font-label-md text-label-md text-on-surface">2-Day Ijen &amp; Bromo Combo</h4>
-                                <span class="font-headline-md text-[18px] text-primary">Rp 2.500.000</span>
+                                <h4 class="font-label-md text-label-md text-on-surface">Kawah &amp; Budaya Siang Hari</h4>
+                                <span class="font-headline-md text-[18px] text-primary">Rp 549.000</span>
                             </div>
                         </label>
                     </div>
-                    <!-- Option 3 -->
                     <div class="relative">
-                        <input class="package-radio hidden" data-name="Daylight Crater &amp; Culture" id="pkg-3" name="package" type="radio" value="1200000"/>
-                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-3">
+                        <input class="package-radio hidden" data-name="Trip Gabungan Kawah Ijen" id="pkg-4" name="package" type="radio" value="250000"/>
+                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-4">
                             <div class="relative h-32 bg-secondary">
-                                <img alt="Daylight Crater &amp; Culture" class="w-full h-full object-cover" src="assets/miner.jpeg"/>
+                                <img alt="Pemandangan Kawah Ijen" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP5ax8Bz9iB0NwAGfOt3OVe6QxjRMTbbN6d1UwBsS5euZZWSQGGhspzOWNVIAh4bssOLvwGZhoFKuXQPYj5ytDMUG6Y3iA1zWau-DeKfMEYHmp1r1g0dL9W_hkpmbYFvfM4kkevz9wPWVCRPPPe3LW4k7mFikyMVRuhht04MLWPyMsb0TzuyKH_AQp5Dj81dkze7xfiHxE3mGQvePmE4iepgzr8zOGiAuUnNKF_Hfjo9S9u4jJDB05ZCG7vqVWbWLIHXT7RPesEjo"/>
                                 <div class="check-icon absolute top-2 right-2 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center opacity-0 scale-50 transition-all duration-200 shadow-sm">
                                     <span class="material-symbols-outlined text-[16px]">check</span>
                                 </div>
                             </div>
                             <div class="p-4 flex flex-col gap-2">
-                                <h4 class="font-label-md text-label-md text-on-surface">Daylight Crater &amp; Culture</h4>
-                                <span class="font-headline-md text-[18px] text-primary">Rp 1.200.000</span>
+                                <h4 class="font-label-md text-label-md text-on-surface">Trip Gabungan Kawah Ijen</h4>
+                                <span class="font-headline-md text-[18px] text-primary">Rp 250.000</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="relative">
+                        <input class="package-radio hidden" data-name="Trip Privat Kawah Ijen" id="pkg-5" name="package" type="radio" value="650000"/>
+                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-5">
+                            <div class="relative h-32 bg-secondary">
+                                <img alt="Pendaki di jalur Kawah Ijen" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC97Rof2T55MBu4YmOP88mkTkbI1mr_X9CoJAcWQcmsgXd_dEvExk8QjyLV9v1JE4vY9Tb8O9_B1lybP3CbyEWl-kDR-gfcdD9da8Y7krUBtgEkRXejqGbl20akQOCYyGmri7pdTOTeY8wQ9m30b0KGFcEcis8BFLww7OXdYQW7GOUprER-rRNDQJ5nXe2BClVUJmL2CbqGaxsqI69XJuGjQEmCGXu_bjQ3WiLD3sRNyzP-B1rZHq5AKt45zPw43WjvVe3fE60o7Lg"/>
+                                <div class="check-icon absolute top-2 right-2 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center opacity-0 scale-50 transition-all duration-200 shadow-sm">
+                                    <span class="material-symbols-outlined text-[16px]">check</span>
+                                </div>
+                            </div>
+                            <div class="p-4 flex flex-col gap-2">
+                                <h4 class="font-label-md text-label-md text-on-surface">Trip Privat Kawah Ijen</h4>
+                                <span class="font-headline-md text-[18px] text-primary">Rp 650.000</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="relative">
+                        <input class="package-radio hidden" data-name="Eksplorasi Ijen &amp; Baluran" id="pkg-6" name="package" type="radio" value="850000"/>
+                        <label class="block h-full border-2 border-outline-variant rounded-lg overflow-hidden cursor-pointer transition-all duration-200 hover:border-primary/50 bg-surface-bright group" for="pkg-6">
+                            <div class="relative h-32 bg-secondary">
+                                <img alt="Savana Baluran" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMiwvZhWS5bcF3tKZfc81OdQGpLfztA3xlYU2HfAvcg2huCi7qYcZVKBFkB2Fi3S9XZVtuqOhLn0T9rJRQ9lbotVD91lxUXWFO-jD2NW8u0C2EA3Xmys41UJ2okh2fFgRZEL4NcFxLEvD7nLjGTUMCYiPbh44MtpPx5zUiLFZhKFy0eWiaWm_RNDup4tuctP4gSt4Tr7bBfE3dhMcjWJXaOOx659R6uZ1L7bHF0GZDEMY3xT2GT-ZXrPhNeH9edPON-kIuCzNvStM"/>
+                                <div class="check-icon absolute top-2 right-2 bg-primary text-on-primary rounded-full w-6 h-6 flex items-center justify-center opacity-0 scale-50 transition-all duration-200 shadow-sm">
+                                    <span class="material-symbols-outlined text-[16px]">check</span>
+                                </div>
+                            </div>
+                            <div class="p-4 flex flex-col gap-2">
+                                <h4 class="font-label-md text-label-md text-on-surface">Eksplorasi Ijen &amp; Baluran</h4>
+                                <span class="font-headline-md text-[18px] text-primary">Rp 850.000</span>
                             </div>
                         </label>
                     </div>
@@ -178,7 +220,7 @@
                     <span class="font-label-md text-label-md text-on-surface" id="summary-package-price">Rp 0</span>
                 </div>
                 <div class="space-y-1 py-2 text-sm" id="summary-services">
-                    <!-- Extra services will be appended here -->
+                    <!-- Layanan tambahan akan ditampilkan di sini -->
                 </div>
             </div>
             <div class="border-t border-outline-variant/30 pt-stack-md mb-stack-lg">
@@ -206,29 +248,29 @@
                 Ijen Adventure
             </a>
             <p class="font-body-md text-body-md opacity-80 mt-2">
-                Premium guided expeditions to the heart of East Java's volcanic wonders.
+                Ekspedisi terpandu premium ke jantung keajaiban gunung berapi di Jawa Timur.
             </p>
         </div>
         <!-- Quick Links -->
         <div class="flex flex-col gap-3">
-            <h4 class="font-headline-md text-[18px] font-semibold mb-2">Explore</h4>
+            <h4 class="font-headline-md text-[18px] font-semibold mb-2">Jelajahi</h4>
             <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="index.html">Beranda</a>
             <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="tentang.html">Tentang</a>
             <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="paket-wisata.html">Paket</a>
         </div>
         <!-- Support Links -->
         <div class="flex flex-col gap-3">
-            <h4 class="font-headline-md text-[18px] font-semibold mb-2">Support</h4>
+            <h4 class="font-headline-md text-[18px] font-semibold mb-2">Dukungan</h4>
             <a class="font-label-md text-label-md text-primary-fixed transition-colors hover:opacity-80" href="pemesanan.html">Pemesanan</a>
             <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="kontak.html">Kontak</a>
-            <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a>
-            <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="#">Terms of Service</a>
+            <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="#">Kebijakan Privasi</a>
+            <a class="font-label-md text-label-md opacity-80 hover:text-primary-fixed transition-colors" href="#">Ketentuan Layanan</a>
         </div>
         <!-- Contact/Newsletter -->
         <div class="flex flex-col gap-4">
-            <h4 class="font-headline-md text-[18px] font-semibold mb-2">Stay Updated</h4>
+            <h4 class="font-headline-md text-[18px] font-semibold mb-2">Tetap Terhubung</h4>
             <div class="flex">
-                <input class="bg-surface-container-highest/20 border border-outline/30 px-4 py-2 rounded-l focus:outline-none focus:border-primary-fixed w-full font-body-md" placeholder="Your email address" type="email"/>
+                <input class="bg-surface-container-highest/20 border border-outline/30 px-4 py-2 rounded-l focus:outline-none focus:border-primary-fixed w-full font-body-md" placeholder="Alamat email Anda" type="email"/>
                 <button class="bg-primary-fixed text-on-primary-fixed px-4 py-2 rounded-r font-label-md hover:opacity-90 transition-opacity">
                     <span class="material-symbols-outlined">arrow_forward</span>
                 </button>
@@ -237,7 +279,7 @@
         <!-- Copyright -->
         <div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-outline/20 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-4">
             <span class="font-body-md text-body-md opacity-60">
-                © 2026 Ijen Adventure Tourism. All rights reserved.
+                © 2026 Ijen Adventure. Hak cipta dilindungi undang-undang.
             </span>
             <div class="flex gap-4">
                 <a class="opacity-80 hover:text-primary-fixed transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
