@@ -72,7 +72,7 @@
                 </div>
                 <div>
                     <label class="block font-label-md text-label-md text-on-surface mb-stack-sm" for="participants">Peserta</label>
-                    <input class="w-full border border-outline-variant rounded p-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all font-body-md text-body-md bg-surface-bright" id="participants" min="1" type="number" value="1"/>
+                    <input class="w-full border border-outline-variant rounded p-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all font-body-md text-body-md bg-surface-bright" id="participants" min="1" max="100" type="number" value="1"/>
                 </div>
             </div>
 
@@ -229,8 +229,17 @@
                     <span class="font-headline-lg text-headline-lg text-primary" id="summary-total">Rp 0</span>
                 </div>
                 <p class="font-body-md text-body-md text-on-surface-variant text-xs mt-1">*Harga belum termasuk pajak daerah</p>
+                <div class="mt-2 p-3 bg-primary/10 border border-primary/20 rounded-md">
+                    <p class="font-body-md text-body-md text-primary text-xs font-semibold flex items-center gap-1">
+                        <span class="material-symbols-outlined text-[14px]">sell</span> Info Diskon:
+                    </p>
+                    <ul class="font-body-md text-body-md text-on-surface-variant text-xs mt-1 list-disc list-inside">
+                        <li>Peserta &gt; 5 orang: <strong>Diskon 10%</strong></li>
+                        <li>Peserta &gt; 10 orang: <strong>Diskon 20%</strong></li>
+                    </ul>
+                </div>
             </div>
-            <button class="w-full bg-primary text-on-primary font-label-md text-label-md py-4 rounded hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm flex items-center justify-center gap-2">
+            <button id="btn-confirm" class="w-full bg-primary text-on-primary font-label-md text-label-md py-4 rounded hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm flex items-center justify-center gap-2">
                 <span class="material-symbols-outlined">check_circle</span>
                 Konfirmasi Pemesanan
             </button>
@@ -288,6 +297,45 @@
         </div>
     </div>
 </footer>
+
+<!-- Modals -->
+<!-- Alert Modal -->
+<div id="alert-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/50 backdrop-blur-sm px-4">
+    <div class="bg-surface rounded-xl shadow-lg max-w-md w-full p-6 text-center transform scale-95 opacity-0 transition-all duration-300">
+        <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4 text-red-500">
+            <span class="material-symbols-outlined text-4xl">error</span>
+        </div>
+        <h3 class="text-headline-md font-bold text-on-surface mb-2">Peringatan!</h3>
+        <p id="alert-message" class="text-body-md text-on-surface-variant mb-6">Harap lengkapi semua data yang diperlukan.</p>
+        <button id="btn-close-alert" class="w-full bg-red-500 text-white font-label-md py-3 rounded hover:bg-red-600 transition-colors">Tutup</button>
+    </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div id="confirm-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/50 backdrop-blur-sm px-4">
+    <div class="bg-surface rounded-xl shadow-lg max-w-md w-full p-6 transform scale-95 opacity-0 transition-all duration-300">
+        <h3 class="text-headline-md font-bold text-primary mb-4 border-b border-outline-variant/30 pb-2">Konfirmasi Pesanan</h3>
+        <div id="confirm-details" class="space-y-3 mb-6 text-body-md text-on-surface">
+            <!-- Details will be injected here -->
+        </div>
+        <div class="flex gap-4">
+            <button id="btn-cancel-confirm" class="flex-1 bg-surface-container-high text-on-surface font-label-md py-3 rounded hover:bg-surface-container-highest transition-colors">Batal</button>
+            <button id="btn-agree-confirm" class="flex-1 bg-primary text-on-primary font-label-md py-3 rounded hover:bg-primary-container hover:text-on-primary-container transition-colors">Setuju</button>
+        </div>
+    </div>
+</div>
+
+<!-- Success Modal -->
+<div id="success-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/50 backdrop-blur-sm px-4">
+    <div class="bg-surface rounded-xl shadow-lg max-w-md w-full p-6 text-center transform scale-95 opacity-0 transition-all duration-300">
+        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 text-green-600">
+            <span class="material-symbols-outlined text-4xl">check_circle</span>
+        </div>
+        <h3 class="text-headline-md font-bold text-on-surface mb-2">Pemesanan Berhasil!</h3>
+        <p id="success-message" class="text-body-md text-on-surface-variant mb-6">Pesanan Anda telah dicatat.</p>
+        <button id="btn-close-success" class="w-full bg-primary text-on-primary font-label-md py-3 rounded hover:bg-primary-container hover:text-on-primary-container transition-colors">Selesai</button>
+    </div>
+</div>
 
 <!-- Page-specific JS: Booking Calculator -->
 <script src="js/pemesanan.js"></script>
